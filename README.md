@@ -82,7 +82,7 @@ Findings shown on the dashboard:
 
 - Complaints are not a representative sample of customers. Volumes also follow news and template campaigns.
 - The issue label is the consumer's own choice and is noisy: several issues overlap, which limits every model.
-- The LLM is small, 4-bit, untrained and judged on 500 complaints, with five model and prompt combinations tried.
+- The LLM is small, 4-bit, not fine-tuned and judged on 500 complaints, with five model and prompt combinations tried.
   This says nothing about larger or fine-tuned models.
 - Topics are approximate: 3 of 30 have a stability below 0.4, and some describe a writing style rather than a
   problem. Reworded copies of the same letter survive the duplicate filter (one letter about overdraft fees forms a topic).
@@ -93,8 +93,8 @@ Findings shown on the dashboard:
 
 ## Run it
 
-Linux x64, Python 3.12, about 8 GB of memory. The first command downloads data and models and takes several hours on
-4 CPU cores. The dashboard only needs the committed result files.
+Linux x64, Python 3.12, about 8 GB of memory. The first command downloads data and models and takes about 3 hours
+on 4 CPU cores. A full rerun from a clean clone gave the same tables; 4 of 750 LLM validation answers changed. The dashboard only needs the committed result files.
 
 ```bash
 make reproduce    # install, test, download, train, evaluate, write results/
