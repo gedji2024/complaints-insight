@@ -50,8 +50,8 @@ def first_of_each_group(texts: Sequence[str], threshold: float = 0.7) -> np.ndar
         removed = False
         for band in range(BANDS):
             buckets: dict[bytes, list[int]] = defaultdict(list)
-            for i in np.flatnonzero(keep):
-                buckets[sigs[i, band * rows : (band + 1) * rows].tobytes()].append(int(i))
+            for i in np.flatnonzero(keep).tolist():
+                buckets[sigs[i, band * rows : (band + 1) * rows].tobytes()].append(i)
             for first, *others in buckets.values():
                 for i in others:
                     if jaccard(sets[first], sets[i]) >= threshold:

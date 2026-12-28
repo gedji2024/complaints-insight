@@ -3,6 +3,7 @@
 import json
 import sys
 from itertools import product
+from typing import Any
 
 import numpy as np
 import pandas as pd
@@ -48,7 +49,7 @@ def linear_svm(c: float, weight: str | None) -> LinearSVC:
 
 
 def logistic(c: float, weight: str | None) -> LogisticRegression:
-    return LogisticRegression(C=c, class_weight=weight, max_iter=500)
+    return LogisticRegression(alpha=1 / c, class_weight=weight, max_iter=500)
 
 
 def dev() -> None:
@@ -58,7 +59,7 @@ def dev() -> None:
     tfidf = make_tfidf()
     x_train, x_val = tfidf.fit_transform(df.text[train]), tfidf.transform(df.text[val])
     emb = np.load(EMBEDDINGS)
-    rows = []
+    rows: list[dict[str, Any]] = []
 
     def record(name: str, params: dict, model) -> None:
         a, b = (emb[train], emb[val]) if name == "embeddings_logreg" else (x_train, x_val)

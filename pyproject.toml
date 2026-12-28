@@ -16,3 +16,6 @@ pythonpath = ["src"]
 
 [tool.ruff]
 line-length = 110
+
+[tool.ruff.lint]
+extend-ignore = ["C408"]

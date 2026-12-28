@@ -1,6 +1,6 @@
-"""Zero-shot classification and extraction with a small open-weight LLM on CPU.
+"""Zero-shot classification and extraction with small open-weight LLMs on CPU.
 
-Model: Qwen2.5-1.5B-Instruct, 4-bit GGUF (Apache-2.0), served locally by llama.cpp (MIT).
+Models: Qwen2.5-1.5B-Instruct and Qwen3-4B, 4-bit GGUF (Apache-2.0), served locally by llama.cpp (MIT).
 The JSON schema is enforced while decoding, so every answer is valid JSON with a known label.
 """
 
@@ -13,13 +13,17 @@ from collections.abc import Iterator
 from contextlib import contextmanager
 
 import pandas as pd
+from sklearn.metrics import f1_score
 
 from .classify import LLM_DEV_PREDS, LLM_TEST_PREDS, labels_of, llm_sample, load
 from .config import MODELS, RESULTS
 
-GGUF = MODELS / "qwen2.5-1.5b-instruct-q4_k_m.gguf"
+GGUF = {"qwen2.5-1.5b": MODELS / "qwen2.5-1.5b-instruct-q4_k_m.gguf", "qwen3-4b": MODELS / "Qwen3-4B-Q4_K_M.gguf"}
+# Compared on validation: three simple prompts on the smallest model, then a better prompt on both models.
+CANDIDATES = {"qwen2.5-1.5b": ["names", "descriptions", "evidence", "grouped"], "qwen3-4b": ["grouped"]}
 SERVER = MODELS / "llama-b13741" / "llama-server"
 PORT = 8099
+LLM_DEV = RESULTS / "dev_llm.json"
 MAX_WORDS = 350  # longer complaints are cut to keep CPU time reasonable
 
 DESCRIPTIONS = {
@@ -45,7 +49,36 @@ TASK = ("You sort complaints about bank accounts and credit cards. Choose the on
         "the main problem of the customer.")
 
 
+GROUPED = """You sort complaints about bank accounts and credit cards by their main problem.
+First decide the product: a bank account (checking, savings, debit card, transfers, payment apps) or a credit card.
+Then choose one issue from the list of that product.
+
+Bank account issues:
+- Managing an account: the general choice for bank accounts. Deposits, withdrawals, transfers, holds, access, \
+errors, scams, debit card or payment app problems.
+- Problem with a lender or other company charging your account: a charge or debit the customer did not authorize.
+- Closing an account: the bank closed or locked the account, or keeps the money after closing it.
+- Opening an account: application refused, account opened without consent, or opening bonus not paid.
+- Problem caused by your funds being low: overdraft or insufficient funds fees, returned payments.
+
+Credit card issues:
+- Problem with a purchase shown on your statement: the general choice for disputed charges, refunds and card fraud.
+- Fees or interest: late fee, annual fee, interest.
+- Getting a credit card: application refused or delayed, or card opened without consent.
+- Closing your account: the company closed the card account, or will not close it.
+- Problem when making payments: a card payment was refused, lost or credited late.
+- Advertising and marketing, including promotional offers: welcome bonus or promotional rate not given.
+- Trouble using your card: card declined or locked, credit limit changed.
+- Struggling to pay your bill: hardship, cannot afford the card bill.
+- Other features, terms, or problems: rewards, balance transfer, customer service, anything else about a card.
+
+Both products:
+- Problem with a credit report or credit score: only when wrong credit report information is the main problem."""
+
+
 def system_prompt(variant: str, labels: list[str]) -> str:
+    if variant == "grouped":
+        return GROUPED
     if variant == "names":
         return TASK + "\nIssues:\n" + "\n".join(f"- {name}" for name in labels)
     text = TASK + "\nIssues:\n" + "\n".join(f"- {name}: {DESCRIPTIONS[name]}" for name in labels)
@@ -62,8 +95,8 @@ def issue_schema(variant: str, labels: list[str]) -> dict:
 
 
 @contextmanager
-def server() -> Iterator[None]:
-    cmd = [SERVER, "-m", GGUF, "--port", PORT, "-c", 4096, "-np", 1, "-t", 4, "--no-webui"]
+def server(model: str) -> Iterator[None]:
+    cmd = [SERVER, "-m", GGUF[model], "--port", PORT, "-c", 4096, "-np", 1, "-t", 4, "--no-webui"]
     proc = subprocess.Popen([str(c) for c in cmd], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     try:
         for _ in range(120):
@@ -84,7 +117,7 @@ def ask(system: str, complaint: str, schema: dict, max_words: int = MAX_WORDS) -
     text = " ".join(complaint.split()[:max_words])
     body = {"messages": [{"role": "system", "content": system},
                          {"role": "user", "content": f"Complaint:\n{text}"}],
-            "temperature": 0, "seed": 0, "max_tokens": 120,
+            "chat_template_kwargs": {"enable_thinking": False}, "temperature": 0, "seed": 0, "max_tokens": 120,
             "response_format": {"type": "json_schema", "json_schema": {"name": "answer", "schema": schema}}}
     req = urllib.request.Request(f"http://127.0.0.1:{PORT}/v1/chat/completions", json.dumps(body).encode(),
                                  {"Content-Type": "application/json"})
@@ -92,35 +125,41 @@ def ask(system: str, complaint: str, schema: dict, max_words: int = MAX_WORDS) -
         return json.loads(json.load(r)["choices"][0]["message"]["content"])
 
 
-def classify(sample: pd.DataFrame, variant: str, labels: list[str]) -> pd.DataFrame:
+def classify(sample: pd.DataFrame, model: str, variant: str, labels: list[str]) -> pd.DataFrame:
     system, schema, rows = system_prompt(variant, labels), issue_schema(variant, labels), []
     for row in sample.itertuples():
         start = time.perf_counter()
         answer = ask(system, row.text, schema)["issue"]
-        rows.append({"complaint_id": row.complaint_id, "variant": variant, "label": row.label,
+        rows.append({"complaint_id": row.complaint_id, "model": model, "prompt": variant, "label": row.label,
                      "prediction": answer, "seconds": round(time.perf_counter() - start, 2)})
     out = pd.DataFrame(rows)
-    print(variant, "accuracy", (out.label == out.prediction).mean(), "sec/doc", out.seconds.mean(), flush=True)
+    print(model, variant, "accuracy", (out.label == out.prediction).mean(), "sec/doc", out.seconds.mean(), flush=True)
     return out
 
 
-def main(stage: str) -> None:
-    from sklearn.metrics import f1_score
+def macro_f1(answers: pd.DataFrame) -> float:
+    used = sorted({*answers.label, *answers.prediction})
+    return float(f1_score(answers.label, answers.prediction, average="macro", labels=used, zero_division=0))
 
+
+def main(stage: str) -> None:
     df = load()
     labels = labels_of(df)
-    with server():
-        if stage == "dev":
-            runs = pd.concat(classify(llm_sample(df, "val"), v, labels) for v in ("names", "descriptions", "evidence"))
-            runs.to_csv(LLM_DEV_PREDS, index=False)
-            f1 = {v: f1_score(g.label, g.prediction, average="macro", zero_division=0, labels=sorted(set(g.label)|set(g.prediction)))
-                  for v, g in runs.groupby("variant")}
-            choice = {"validation_macro_f1": f1, "chosen_prompt": max(f1, key=lambda v: f1[v])}
-            (RESULTS / "dev_llm.json").write_text(json.dumps(choice, indent=2) + "\n")
-            print(choice)
-        else:
-            variant = json.loads((RESULTS / "dev_llm.json").read_text())["chosen_prompt"]
-            classify(llm_sample(df, "test"), variant, labels).to_csv(LLM_TEST_PREDS, index=False)
+    if stage == "dev":
+        runs = []
+        for model, prompts in CANDIDATES.items():
+            with server(model):
+                runs += [classify(llm_sample(df, "val"), model, prompt, labels) for prompt in prompts]
+        pd.concat(runs).to_csv(LLM_DEV_PREDS, index=False)
+        rows = [{"model": r.model.iloc[0], "prompt": r.prompt.iloc[0], "macro_f1": macro_f1(r),
+                 "accuracy": float((r.label == r.prediction).mean())} for r in runs]
+        best = max(rows, key=lambda r: r["macro_f1"])
+        LLM_DEV.write_text(json.dumps({"validation_runs": rows, "chosen": best}, indent=2) + "\n")
+        print(best)
+    else:
+        best = json.loads(LLM_DEV.read_text())["chosen"]
+        with server(best["model"]):
+            classify(llm_sample(df, "test"), best["model"], best["prompt"], labels).to_csv(LLM_TEST_PREDS, index=False)
 
 
 if __name__ == "__main__":

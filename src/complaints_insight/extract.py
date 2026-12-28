@@ -51,7 +51,7 @@ def checked_sample() -> pd.DataFrame:
 
 
 def run_llm() -> None:
-    from .llm import ask, server
+    from .llm import LLM_DEV, ask, server
 
     system = ("You read complaints about banks. Return JSON with two fields. "
               "channels: every channel the customer and the bank used to contact each other about the problem. "
@@ -60,7 +60,7 @@ def run_llm() -> None:
               "properties": {"channels": {"type": "array", "items": {"type": "string", "enum": CHANNELS}, "maxItems": 6},
                              "main_amount": {"type": ["number", "null"]}}}
     rows = []
-    with server():
+    with server(json.loads(LLM_DEV.read_text())["chosen"]["model"]):
         for row in checked_sample().itertuples():
             answer = ask(system, row.narrative, schema, max_words=1000)
             rows.append({"complaint_id": row.complaint_id, "channels": "|".join(sorted(set(answer["channels"]))),
@@ -92,7 +92,7 @@ def evaluate() -> None:
     llm = pd.read_csv(LLM_FILE).set_index("complaint_id").loc[gold.complaint_id]
     text = checked_sample().set_index("complaint_id").narrative.loc[gold.complaint_id].tolist()
     rule_amounts = [extract_amounts(t) for t in text]
-    main_true = [{v} if v == v else set() for v in gold.main_amount]
+    main_true = [{v} if pd.notna(v) else set() for v in gold.main_amount]
     out = {
         "n_complaints": len(gold), "label_source": "AI-labelled, not human-labelled",
         "all_amounts": {"rules": with_interval([{float(x) for x in s} for s in split(gold.amounts)],
@@ -101,7 +101,7 @@ def evaluate() -> None:
             [len(extract_dates(t)) == n for t, n in zip(text, gold.n_dates)]).mean())},
         "main_amount": {
             "rules_largest_amount": with_interval(main_true, [set(a[-1:]) for a in rule_amounts]),
-            "llm": with_interval(main_true, [{v} if v == v else set() for v in llm.main_amount])},
+            "llm": with_interval(main_true, [{v} if pd.notna(v) else set() for v in llm.main_amount])},
         "channels": {"rules": with_interval(split(gold.channels), [set(extract_channels(t)) for t in text]),
                      "llm": with_interval(split(gold.channels), split(llm.channels))},
     }

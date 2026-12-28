@@ -1,0 +1,522 @@
+{
+  "mean_stability_by_k": {
+    "10": 0.7613256918520076,
+    "15": 0.7075686886213202,
+    "20": 0.6125756347195976,
+    "25": 0.5827620539075647,
+    "30": 0.5978199303276703
+  },
+  "chosen_k": 30,
+  "topics": [
+    {
+      "topic": 0,
+      "share": 0.004777663171164976,
+      "stability": 0.7575757575757576,
+      "top_words": [
+        "received",
+        "sent",
+        "email",
+        "letter",
+        "mail",
+        "stating",
+        "called",
+        "send",
+        "address",
+        "receive"
+      ]
+    },
+    {
+      "topic": 1,
+      "share": 0.096985846083319,
+      "stability": 0.5457875457875457,
+      "top_words": [
+        "financial",
+        "matter",
+        "complaint",
+        "regarding",
+        "explanation",
+        "despite",
+        "resolution",
+        "request",
+        "consumer",
+        "review"
+      ]
+    },
+    {
+      "topic": 2,
+      "share": 0.019447309609764485,
+      "stability": 0.7016317016317016,
+      "top_words": [
+        "fees",
+        "overdraft",
+        "charged",
+        "negative",
+        "charging",
+        "draft",
+        "protection",
+        "years",
+        "cover",
+        "overdrawn"
+      ]
+    },
+    {
+      "topic": 3,
+      "share": 0.036953469715202567,
+      "stability": 0.5636363636363636,
+      "top_words": [
+        "funds",
+        "access",
+        "release",
+        "hold",
+        "transfer",
+        "available",
+        "released",
+        "returned",
+        "holding",
+        "restricted"
+      ]
+    },
+    {
+      "topic": 4,
+      "share": 0.007614176838003553,
+      "stability": 0.8545454545454545,
+      "top_words": [
+        "practices",
+        "transactions",
+        "aligns",
+        "settled",
+        "insufficient",
+        "similar",
+        "posting",
+        "findings",
+        "despite",
+        "sufficient"
+      ]
+    },
+    {
+      "topic": 5,
+      "share": 0.027598704945275342,
+      "stability": 0.5123543123543123,
+      "top_words": [
+        "reporting",
+        "inaccurate",
+        "information",
+        "fcra",
+        "act",
+        "fair",
+        "reported",
+        "debt",
+        "consumer",
+        "accurate"
+      ]
+    },
+    {
+      "topic": 6,
+      "share": 0.05756833419288293,
+      "stability": 0.5641025641025641,
+      "top_words": [
+        "got",
+        "called",
+        "know",
+        "help",
+        "like",
+        "pay",
+        "dont",
+        "going",
+        "im",
+        "asked"
+      ]
+    },
+    {
+      "topic": 7,
+      "share": 0.004577101598762248,
+      "stability": 0.7206793206793207,
+      "top_words": [
+        "fraud",
+        "fraudulent",
+        "department",
+        "reported",
+        "activity",
+        "case",
+        "alert",
+        "scam",
+        "investigation",
+        "immediately"
+      ]
+    },
+    {
+      "topic": 8,
+      "share": 0.024654747578935304,
+      "stability": 0.9272727272727274,
+      "top_words": [
+        "bonus",
+        "offer",
+        "promotional",
+        "promotion",
+        "terms",
+        "applied",
+        "requirements",
+        "met",
+        "opening",
+        "points"
+      ]
+    },
+    {
+      "topic": 9,
+      "share": 0.013179760472179244,
+      "stability": 0.598068598068598,
+      "top_words": [
+        "money",
+        "took",
+        "sent",
+        "taken",
+        "dollars",
+        "need",
+        "refund",
+        "send",
+        "stolen",
+        "taking"
+      ]
+    },
+    {
+      "topic": 10,
+      "share": 0.03561400492808435,
+      "stability": 0.8545454545454547,
+      "top_words": [
+        "closed",
+        "reason",
+        "closure",
+        "close",
+        "closing",
+        "notice",
+        "explanation",
+        "years",
+        "activity",
+        "warning"
+      ]
+    },
+    {
+      "topic": 11,
+      "share": 0.030284797432811872,
+      "stability": 0.6493506493506492,
+      "top_words": [
+        "payment",
+        "late",
+        "payments",
+        "make",
+        "pay",
+        "missed",
+        "time",
+        "minimum",
+        "fees",
+        "history"
+      ]
+    },
+    {
+      "topic": 12,
+      "share": 0.02524926938284339,
+      "stability": 0.6432900432900432,
+      "top_words": [
+        "cash",
+        "app",
+        "support",
+        "advance",
+        "mobile",
+        "cashapp",
+        "tried",
+        "apps",
+        "appeal",
+        "use"
+      ]
+    },
+    {
+      "topic": 13,
+      "share": 0.04309924932668615,
+      "stability": 0.834965034965035,
+      "top_words": [
+        "check",
+        "deposited",
+        "checks",
+        "hold",
+        "cashed",
+        "cleared",
+        "deposit",
+        "branch",
+        "mailed",
+        "mobile"
+      ]
+    },
+    {
+      "topic": 14,
+      "share": 0.026903902355165894,
+      "stability": 0.5267399267399268,
+      "top_words": [
+        "deposit",
+        "direct",
+        "employer",
+        "deposits",
+        "technical",
+        "paycheck",
+        "issues",
+        "upheld",
+        "violate",
+        "cited"
+      ]
+    },
+    {
+      "topic": 15,
+      "share": 0.051315110881897885,
+      "stability": 0.4056531703590527,
+      "top_words": [
+        "dispute",
+        "merchant",
+        "refund",
+        "evidence",
+        "provided",
+        "item",
+        "delivered",
+        "proof",
+        "return",
+        "documentation"
+      ]
+    },
+    {
+      "topic": 16,
+      "share": 0.050648959944988824,
+      "stability": 0.7622377622377623,
+      "top_words": [
+        "balance",
+        "paid",
+        "statement",
+        "pay",
+        "remaining",
+        "month",
+        "transfer",
+        "promotional",
+        "negative",
+        "paying"
+      ]
+    },
+    {
+      "topic": 17,
+      "share": 0.031230301988424733,
+      "stability": 0.7986013986013987,
+      "top_words": [
+        "opened",
+        "open",
+        "checking",
+        "savings",
+        "knowledge",
+        "new",
+        "opening",
+        "close",
+        "consent",
+        "branch"
+      ]
+    },
+    {
+      "topic": 18,
+      "share": 0.04332846255228927,
+      "stability": 0.3904761904761905,
+      "top_words": [
+        "charge",
+        "charged",
+        "disputed",
+        "purchase",
+        "dispute",
+        "hotel",
+        "authorize",
+        "canceled",
+        "unauthorized",
+        "statement"
+      ]
+    },
+    {
+      "topic": 19,
+      "share": 0.031803335052432526,
+      "stability": 0.440829346092504,
+      "top_words": [
+        "charges",
+        "fraudulent",
+        "purchases",
+        "disputed",
+        "dispute",
+        "make",
+        "new",
+        "total",
+        "used",
+        "responsible"
+      ]
+    },
+    {
+      "topic": 20,
+      "share": 0.018029052776345197,
+      "stability": 0.3826839826839826,
+      "top_words": [
+        "days",
+        "business",
+        "day",
+        "wait",
+        "called",
+        "later",
+        "provisional",
+        "receive",
+        "today",
+        "personal"
+      ]
+    },
+    {
+      "topic": 21,
+      "share": 0.03181766087903272,
+      "stability": 0.5010989010989011,
+      "top_words": [
+        "claim",
+        "denied",
+        "filed",
+        "police",
+        "claims",
+        "denial",
+        "evidence",
+        "dispute",
+        "stolen",
+        "submitted"
+      ]
+    },
+    {
+      "topic": 22,
+      "share": 0.03232622772333964,
+      "stability": 0.6713286713286712,
+      "top_words": [
+        "fee",
+        "charged",
+        "annual",
+        "late",
+        "refund",
+        "monthly",
+        "charging",
+        "waive",
+        "month",
+        "waived"
+      ]
+    },
+    {
+      "topic": 23,
+      "share": 0.02283536760071056,
+      "stability": 0.10769230769230768,
+      "top_words": [
+        "transaction",
+        "purchase",
+        "debit",
+        "authorized",
+        "posted",
+        "declined",
+        "pending",
+        "used",
+        "make",
+        "processed"
+      ]
+    },
+    {
+      "topic": 24,
+      "share": 0.03943900063033637,
+      "stability": 0.47912087912087903,
+      "top_words": [
+        "transactions",
+        "unauthorized",
+        "authorize",
+        "regulation",
+        "debit",
+        "investigation",
+        "authorized",
+        "electronic",
+        "authorization",
+        "provisional"
+      ]
+    },
+    {
+      "topic": 25,
+      "share": 0.04243309838977709,
+      "stability": 0.598068598068598,
+      "top_words": [
+        "report",
+        "identity",
+        "theft",
+        "police",
+        "fraudulent",
+        "victim",
+        "ftc",
+        "removed",
+        "stolen",
+        "filed"
+      ]
+    },
+    {
+      "topic": 26,
+      "share": 0.04264798578878001,
+      "stability": 0.4791208791208791,
+      "top_words": [
+        "customer",
+        "service",
+        "representative",
+        "supervisor",
+        "issue",
+        "spoke",
+        "contacted",
+        "called",
+        "speak",
+        "times"
+      ]
+    },
+    {
+      "topic": 27,
+      "share": 0.0440805684487995,
+      "stability": 0.5934065934065933,
+      "top_words": [
+        "company",
+        "debt",
+        "contact",
+        "information",
+        "contacted",
+        "insurance",
+        "product",
+        "companies",
+        "reached",
+        "paid"
+      ]
+    },
+    {
+      "topic": 28,
+      "share": 0.02336542318491777,
+      "stability": 0.47113237639553435,
+      "top_words": [
+        "atm",
+        "machine",
+        "branch",
+        "went",
+        "withdrawal",
+        "cash",
+        "receipt",
+        "deposit",
+        "withdraw",
+        "error"
+      ]
+    },
+    {
+      "topic": 29,
+      "share": 0.0401911065268466,
+      "stability": 0.5986013986013986,
+      "top_words": [
+        "number",
+        "phone",
+        "security",
+        "access",
+        "social",
+        "information",
+        "verify",
+        "address",
+        "online",
+        "verification"
+      ]
+    }
+  ]
+}
