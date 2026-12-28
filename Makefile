@@ -1,8 +1,8 @@
 PY := .venv/bin/python
-.PHONY: reproduce setup test data dev final topics dashboard
+.PHONY: reproduce setup test data dev final topics report dashboard
 .NOTPARALLEL:
 
-reproduce: setup test data dev final topics  ## everything, from download to result files
+reproduce: setup test data dev final topics report  ## everything, from download to result files
 
 setup:
 	python3 -m venv .venv
@@ -31,6 +31,9 @@ final:  ## final evaluation on test months
 topics:
 	$(PY) -m complaints_insight.topics fit
 	$(PY) -m complaints_insight.topics trends
+
+report:  ## dashboard findings and README tables, from result files
+	$(PY) -m complaints_insight.report
 
 dashboard:
 	$(PY) -m streamlit run dashboard/app.py
