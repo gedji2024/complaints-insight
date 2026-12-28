@@ -69,7 +69,7 @@ if product == "Both products" and len(flagged):
 c1.plotly_chart(style(fig), width="stretch")
 c2.markdown("**Number of complaints about this topic**")
 c2.plotly_chart(style(go.Figure(go.Bar(x=in_topic.index, y=in_topic, marker_color=GREY))), width="stretch")
-st.caption(f"{int(tests.emerging.sum())} of {len(tests)} topic-months pass the test. "
+st.markdown(f"{int(tests.emerging.sum())} of {len(tests)} topic-months pass the test. "
            "Orange diamonds would mark an unusual rise: share at least 1.25 times the previous 6 months, with a false discovery rate of 5% over "
            "all topics and months. Tested from April 2025. Shown for both products together. July 2026 is incomplete and is not tested.")
 
@@ -101,6 +101,6 @@ st.dataframe(topics.sort_values("n", ascending=False).rename(columns={
     column_config={c: st.column_config.NumberColumn(format="percent") for c in
                    ("With an amount", "Phone", "Branch", "Online/app", "Email", "Letter", "Chat")}
     | {"Median largest amount ($)": st.column_config.NumberColumn(format="$%d")})
-st.caption("Topics come from a topic model; their names were written by an AI assistant from the top words. Channel columns "
+st.markdown("Topics come from a topic model; their names were written by an AI assistant from the top words. Channel columns "
            "show the share of complaints where keyword rules find a mention of the channel. Source: CFPB Consumer Complaint "
            "Database Narratives Archive (public domain).")

@@ -1,0 +1,14 @@
+[
+  [
+    "January 2025 was an incident, not a trend",
+    "11,511 complaints, against 5,429 in December. Two topics jumped: Copied letters about overdraft fees (955, 8.3% of the month); Direct deposits missing or late (1,749, 15.2% of the month). On 2025-01-17, 60% of the bank account complaints name Capital One, which had a widely reported payment outage that week. Remove this month before reading any trend."
+  ],
+  [
+    "No other topic rose clearly",
+    "450 topic-months were tested from April 2025 to June 2026. 18 looked unusual before correction for multiple testing, and 0 after it. The test would find about 83% of doublings but only 26.5% of 1.5-times rises, so smaller changes can be missed."
+  ],
+  [
+    "A simple model sorts complaints, with errors",
+    "TF-IDF with a linear model finds the consumer's issue for 63% of 29,700 later complaints (15 issues). On the same 500 complaints it is better than Qwen3-4B used without training: macro-F1 0.58 against 0.33. About 37% of its answers differ from the consumer's choice."
+  ]
+]

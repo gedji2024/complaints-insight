@@ -10,6 +10,7 @@ from complaints_insight.dedup import first_of_each_group
 from complaints_insight.evaluate import bootstrap, scores
 from complaints_insight.extract import extract_amounts, extract_channels, extract_dates, prf
 from complaints_insight.llm import DESCRIPTIONS, issue_schema
+from complaints_insight.report import verdict
 from complaints_insight.topics import emerging, match_topics
 
 LETTER = "I am writing about the bank account that was closed without any notice and my money is still held by them"
@@ -93,3 +94,9 @@ def test_dataset_split_is_ordered_in_time_and_matches_summary():
     assert limits.loc["train", "max"] < limits.loc["val", "min"] and limits.loc["val", "max"] < limits.loc["test", "min"]
     assert df.complaint_id.is_unique
     assert len(df) == json.loads((RESULTS / "data_summary.json").read_text())["kept"]
+
+
+def test_verdict_needs_the_whole_interval_on_one_side():
+    assert verdict({"ci95": [0.1, 0.3]}) == "better than"
+    assert verdict({"ci95": [-0.3, -0.1]}) == "worse than"
+    assert verdict({"ci95": [-0.1, 0.3]}) == "not clearly different from"

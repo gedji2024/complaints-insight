@@ -10,6 +10,7 @@ first 2,600 characters before the rules or the LLM were run on them.
   (phone, branch, online, email, letter including fax, chat). Contacts with a merchant do not count.
 - `amounts`: every distinct dollar amount in the text.
 - `main_amount`: the amount in dispute; empty if there is none or if it is ambiguous.
-- `n_dates`: number of date mentions, including dates the CFPB redacted (XX/XX/XXXX).
+- `n_dates`: number of date mentions, including dates the CFPB redacted (XX/XX/XXXX). A year alone ("in 2025")
+  was not counted, and the rules do not look for it either, so the perfect date score is not informative.
 
 `topic_names_ai.csv`: short topic names written by the AI assistant from the top words of each topic.

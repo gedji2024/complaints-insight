@@ -86,14 +86,13 @@ def tables() -> str:
               "| Accuracy | " + " | ".join(f"{v:.3f}" for v in curve.accuracy_llm_subsample) + " |"]
     lines += ["", f"Extraction, F1 on {ext['n_complaints']} **AI-labelled** complaints:", "",
               "| Field | Rules | LLM |", "|---|---|---|"]
-    rows = [("All dollar amounts", ext["all_amounts"]["rules"], None),
-            ("Amount in dispute (rule: largest amount)", ext["main_amount"]["rules_largest_amount"], ext["main_amount"]["llm"]),
+    rows = [("Amount in dispute (rule: largest amount)", ext["main_amount"]["rules_largest_amount"], ext["main_amount"]["llm"]),
             ("Contact channels", ext["channels"]["rules"], ext["channels"]["llm"])]
     for name, rules, model in rows:
-        cells = [ci({"value": r["f1"], "ci95": r["f1_ci95"]}, 2) if r else "not run" for r in (rules, model)]
+        cells = [ci({"value": r["f1"], "ci95": r["f1_ci95"]}, 2) for r in (rules, model)]
         lines.append(f"| {name} | {cells[0]} | {cells[1]} |")
-    lines += ["", ("The number of date mentions is exactly right in "
-              f"{ext['date_mentions']['rules_exact_count_rate']:.0%} of these complaints.")]
+    lines += ["", (f"The rules also find every labelled dollar amount (F1 {ext['all_amounts']['rules']['f1']:.2f}) and date mention. "
+                   "This proves little: the CFPB writes both in a fixed format, and the labels follow that format.")]
     return "\n".join(lines)
 
 
