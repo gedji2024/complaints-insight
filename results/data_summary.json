@@ -1,0 +1,101 @@
+{
+  "narratives_in_window": 151298,
+  "removed_under_10_words": 494,
+  "removed_near_duplicates": 11196,
+  "kept": 139608,
+  "kept_by_split": {
+    "train": 98576,
+    "test": 29700,
+    "val": 11332
+  },
+  "by_month": {
+    "2024-10": {
+      "published": 5389,
+      "kept": 5188
+    },
+    "2024-11": {
+      "published": 5508,
+      "kept": 5254
+    },
+    "2024-12": {
+      "published": 5667,
+      "kept": 5429
+    },
+    "2025-01": {
+      "published": 17688,
+      "kept": 11511
+    },
+    "2025-02": {
+      "published": 6340,
+      "kept": 5623
+    },
+    "2025-03": {
+      "published": 5909,
+      "kept": 5661
+    },
+    "2025-04": {
+      "published": 6091,
+      "kept": 5883
+    },
+    "2025-05": {
+      "published": 6602,
+      "kept": 6446
+    },
+    "2025-06": {
+      "published": 6781,
+      "kept": 6570
+    },
+    "2025-07": {
+      "published": 7739,
+      "kept": 7494
+    },
+    "2025-08": {
+      "published": 7761,
+      "kept": 7193
+    },
+    "2025-09": {
+      "published": 7573,
+      "kept": 6753
+    },
+    "2025-10": {
+      "published": 6815,
+      "kept": 6332
+    },
+    "2025-11": {
+      "published": 7268,
+      "kept": 6967
+    },
+    "2025-12": {
+      "published": 6397,
+      "kept": 6272
+    },
+    "2026-01": {
+      "published": 7580,
+      "kept": 7446
+    },
+    "2026-02": {
+      "published": 3962,
+      "kept": 3886
+    },
+    "2026-03": {
+      "published": 6812,
+      "kept": 6729
+    },
+    "2026-04": {
+      "published": 7380,
+      "kept": 7216
+    },
+    "2026-05": {
+      "published": 6079,
+      "kept": 5948
+    },
+    "2026-06": {
+      "published": 6110,
+      "kept": 6027
+    },
+    "2026-07": {
+      "published": 3847,
+      "kept": 3780
+    }
+  }
+}
