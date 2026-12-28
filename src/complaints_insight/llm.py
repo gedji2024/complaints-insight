@@ -16,7 +16,7 @@ import pandas as pd
 from sklearn.metrics import f1_score
 
 from .classify import LLM_DEV_PREDS, LLM_TEST_PREDS, labels_of, llm_sample, load
-from .config import MODELS, RESULTS
+from .config import INTERIM, MODELS, RESULTS
 
 GGUF = {"qwen2.5-1.5b": MODELS / "qwen2.5-1.5b-instruct-q4_k_m.gguf", "qwen3-4b": MODELS / "Qwen3-4B-Q4_K_M.gguf"}
 # Compared on validation: three simple prompts on the smallest model, then a better prompt on both models.
@@ -121,17 +121,27 @@ def ask(system: str, complaint: str, schema: dict, max_words: int = MAX_WORDS) -
             "response_format": {"type": "json_schema", "json_schema": {"name": "answer", "schema": schema}}}
     req = urllib.request.Request(f"http://127.0.0.1:{PORT}/v1/chat/completions", json.dumps(body).encode(),
                                  {"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=300) as r:
-        return json.loads(json.load(r)["choices"][0]["message"]["content"])
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=300) as r:
+                return json.loads(json.load(r)["choices"][0]["message"]["content"])
+        except OSError as error:  # a stalled CPU, not a bad answer: same request again
+            print("retry", attempt + 1, error, flush=True)
+    raise RuntimeError("no answer from llama-server after 3 attempts")
 
 
 def classify(sample: pd.DataFrame, model: str, variant: str, labels: list[str]) -> pd.DataFrame:
-    system, schema, rows = system_prompt(variant, labels), issue_schema(variant, labels), []
-    for row in sample.itertuples():
+    """Every answer is saved at once, so an interrupted run restarts where it stopped (delete the file to redo)."""
+    system, schema = system_prompt(variant, labels), issue_schema(variant, labels)
+    saved = INTERIM / f"llm_{model}_{variant}_{len(sample)}.jsonl"
+    rows = [json.loads(line) for line in saved.read_text().splitlines()] if saved.exists() else []
+    for row in sample.iloc[len(rows):].itertuples():
         start = time.perf_counter()
         answer = ask(system, row.text, schema)["issue"]
         rows.append({"complaint_id": row.complaint_id, "model": model, "prompt": variant, "label": row.label,
                      "prediction": answer, "seconds": round(time.perf_counter() - start, 2)})
+        with saved.open("a") as f:
+            f.write(json.dumps(rows[-1]) + "\n")
     out = pd.DataFrame(rows)
     print(model, variant, "accuracy", (out.label == out.prediction).mean(), "sec/doc", out.seconds.mean(), flush=True)
     return out
