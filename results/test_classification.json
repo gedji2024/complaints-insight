@@ -1,0 +1,417 @@
+{
+  "n_fit": 109908,
+  "n_test": 29700,
+  "full_test": {
+    "models": {
+      "majority": {
+        "macro_f1": {
+          "value": 0.030470846970405387,
+          "ci95": [
+            0.030063042251527578,
+            0.030907244682659336
+          ]
+        },
+        "accuracy": {
+          "value": 0.29622895622895623,
+          "ci95": [
+            0.29111026936026935,
+            0.3017516835016835
+          ]
+        }
+      },
+      "tfidf_nb": {
+        "macro_f1": {
+          "value": 0.4335628226364537,
+          "ci95": [
+            0.4245988739666836,
+            0.4422097692463742
+          ]
+        },
+        "accuracy": {
+          "value": 0.5612121212121212,
+          "ci95": [
+            0.5555883838383839,
+            0.5669713804713805
+          ]
+        }
+      },
+      "tfidf_svm": {
+        "macro_f1": {
+          "value": 0.5799611922411719,
+          "ci95": [
+            0.5722800260242185,
+            0.587096199724989
+          ]
+        },
+        "accuracy": {
+          "value": 0.6293939393939394,
+          "ci95": [
+            0.6241069023569024,
+            0.6346136363636363
+          ]
+        }
+      },
+      "embeddings_logreg": {
+        "macro_f1": {
+          "value": 0.5427660811945182,
+          "ci95": [
+            0.5341281644038394,
+            0.5507223027892622
+          ]
+        },
+        "accuracy": {
+          "value": 0.6184175084175084,
+          "ci95": [
+            0.6127912457912458,
+            0.6237710437710438
+          ]
+        }
+      }
+    },
+    "differences": {
+      "tfidf_svm - embeddings_logreg": {
+        "macro_f1": {
+          "value": 0.03719511104665374,
+          "ci95": [
+            0.030119933618590698,
+            0.044344605317470795
+          ]
+        },
+        "accuracy": {
+          "value": 0.010976430976430973,
+          "ci95": [
+            0.005824074074073984,
+            0.01609848484848491
+          ]
+        }
+      },
+      "tfidf_svm - tfidf_nb": {
+        "macro_f1": {
+          "value": 0.14639836960471825,
+          "ci95": [
+            0.1379539333059243,
+            0.15514133496361304
+          ]
+        },
+        "accuracy": {
+          "value": 0.06818181818181823,
+          "ci95": [
+            0.06279292929292934,
+            0.07333670033670037
+          ]
+        }
+      }
+    }
+  },
+  "per_class_f1": {
+    "majority": {
+      "Advertising and marketing, including promotional offers": 0.0,
+      "Closing an account": 0.0,
+      "Closing your account": 0.0,
+      "Fees or interest": 0.0,
+      "Getting a credit card": 0.0,
+      "Managing an account": 0.45706270455608083,
+      "Opening an account": 0.0,
+      "Other features, terms, or problems": 0.0,
+      "Problem caused by your funds being low": 0.0,
+      "Problem when making payments": 0.0,
+      "Problem with a credit report or credit score": 0.0,
+      "Problem with a lender or other company charging your account": 0.0,
+      "Problem with a purchase shown on your statement": 0.0,
+      "Struggling to pay your bill": 0.0,
+      "Trouble using your card": 0.0
+    },
+    "tfidf_nb": {
+      "Advertising and marketing, including promotional offers": 0.49125475285171105,
+      "Closing an account": 0.2833150784958014,
+      "Closing your account": 0.43382827630729504,
+      "Fees or interest": 0.6071799128449886,
+      "Getting a credit card": 0.5730253353204173,
+      "Managing an account": 0.6698005838982631,
+      "Opening an account": 0.48392752776154296,
+      "Other features, terms, or problems": 0.3651642475171887,
+      "Problem caused by your funds being low": 0.47110552763819097,
+      "Problem when making payments": 0.18666666666666668,
+      "Problem with a credit report or credit score": 0.502861503243037,
+      "Problem with a lender or other company charging your account": 0.09213893967093235,
+      "Problem with a purchase shown on your statement": 0.6759295808005052,
+      "Struggling to pay your bill": 0.3263598326359833,
+      "Trouble using your card": 0.3408845738942826
+    },
+    "tfidf_svm": {
+      "Advertising and marketing, including promotional offers": 0.5794511805998723,
+      "Closing an account": 0.6098052384150436,
+      "Closing your account": 0.5896012115093388,
+      "Fees or interest": 0.7106430155210643,
+      "Getting a credit card": 0.6501315295001879,
+      "Managing an account": 0.6761241291956934,
+      "Opening an account": 0.6348547717842323,
+      "Other features, terms, or problems": 0.4685337726523888,
+      "Problem caused by your funds being low": 0.5686274509803921,
+      "Problem when making payments": 0.47253333333333336,
+      "Problem with a credit report or credit score": 0.5494600431965443,
+      "Problem with a lender or other company charging your account": 0.4315831344470963,
+      "Problem with a purchase shown on your statement": 0.7649037563072323,
+      "Struggling to pay your bill": 0.4539614561027837,
+      "Trouble using your card": 0.5392038600723763
+    },
+    "embeddings_logreg": {
+      "Advertising and marketing, including promotional offers": 0.5274725274725275,
+      "Closing an account": 0.5731578947368421,
+      "Closing your account": 0.5518610421836229,
+      "Fees or interest": 0.6697432939140467,
+      "Getting a credit card": 0.6189710610932476,
+      "Managing an account": 0.7029301277235162,
+      "Opening an account": 0.5736759307813319,
+      "Other features, terms, or problems": 0.42857142857142855,
+      "Problem caused by your funds being low": 0.5490196078431373,
+      "Problem when making payments": 0.38396897220426635,
+      "Problem with a credit report or credit score": 0.5315487571701721,
+      "Problem with a lender or other company charging your account": 0.29393855521727097,
+      "Problem with a purchase shown on your statement": 0.7389318669027869,
+      "Struggling to pay your bill": 0.5099337748344371,
+      "Trouble using your card": 0.4877663772691397
+    }
+  },
+  "llm_subsample": {
+    "n": 500,
+    "models": {
+      "majority": {
+        "macro_f1": {
+          "value": 0.030134158926728587,
+          "ci95": [
+            0.0268370607028754,
+            0.03338330834582708
+          ]
+        },
+        "accuracy": {
+          "value": 0.292,
+          "ci95": [
+            0.252,
+            0.33
+          ]
+        }
+      },
+      "tfidf_nb": {
+        "macro_f1": {
+          "value": 0.4082230731215096,
+          "ci95": [
+            0.3470151376381498,
+            0.45691951612732495
+          ]
+        },
+        "accuracy": {
+          "value": 0.57,
+          "ci95": [
+            0.526,
+            0.61405
+          ]
+        }
+      },
+      "tfidf_svm": {
+        "macro_f1": {
+          "value": 0.5764141357685163,
+          "ci95": [
+            0.5096255745962054,
+            0.6221573070536074
+          ]
+        },
+        "accuracy": {
+          "value": 0.634,
+          "ci95": [
+            0.592,
+            0.672
+          ]
+        }
+      },
+      "embeddings_logreg": {
+        "macro_f1": {
+          "value": 0.5083962910677979,
+          "ci95": [
+            0.4389767982651789,
+            0.5552173795919381
+          ]
+        },
+        "accuracy": {
+          "value": 0.618,
+          "ci95": [
+            0.57395,
+            0.662
+          ]
+        }
+      },
+      "llm_zero_shot": {
+        "macro_f1": {
+          "value": 0.33299522904790524,
+          "ci95": [
+            0.25827957406537316,
+            0.38260024214862093
+          ]
+        },
+        "accuracy": {
+          "value": 0.376,
+          "ci95": [
+            0.336,
+            0.418
+          ]
+        }
+      }
+    },
+    "differences": {
+      "tfidf_svm - llm_zero_shot": {
+        "macro_f1": {
+          "value": 0.24341890672061106,
+          "ci95": [
+            0.16970200587280862,
+            0.32163023435546595
+          ]
+        },
+        "accuracy": {
+          "value": 0.258,
+          "ci95": [
+            0.20600000000000007,
+            0.30800000000000005
+          ]
+        }
+      },
+      "embeddings_logreg - llm_zero_shot": {
+        "macro_f1": {
+          "value": 0.1754010620198927,
+          "ci95": [
+            0.10835822990972131,
+            0.25173864598687995
+          ]
+        },
+        "accuracy": {
+          "value": 0.242,
+          "ci95": [
+            0.18799999999999994,
+            0.292
+          ]
+        }
+      }
+    }
+  },
+  "learning_curve_tfidf_svm": [
+    {
+      "n_labels": 150,
+      "draw": 0,
+      "macro_f1": 0.2707414945298445,
+      "accuracy": 0.4478787878787879,
+      "macro_f1_llm_subsample": 0.24124432699704984,
+      "accuracy_llm_subsample": 0.438
+    },
+    {
+      "n_labels": 150,
+      "draw": 1,
+      "macro_f1": 0.2877489766526065,
+      "accuracy": 0.38151515151515153,
+      "macro_f1_llm_subsample": 0.27762330140694724,
+      "accuracy_llm_subsample": 0.368
+    },
+    {
+      "n_labels": 150,
+      "draw": 2,
+      "macro_f1": 0.24897400215968324,
+      "accuracy": 0.41545454545454547,
+      "macro_f1_llm_subsample": 0.23199990708227144,
+      "accuracy_llm_subsample": 0.418
+    },
+    {
+      "n_labels": 500,
+      "draw": 0,
+      "macro_f1": 0.40213934706364696,
+      "accuracy": 0.5186531986531987,
+      "macro_f1_llm_subsample": 0.40711729930312407,
+      "accuracy_llm_subsample": 0.54
+    },
+    {
+      "n_labels": 500,
+      "draw": 1,
+      "macro_f1": 0.3910263508342406,
+      "accuracy": 0.49575757575757573,
+      "macro_f1_llm_subsample": 0.3337630844520463,
+      "accuracy_llm_subsample": 0.484
+    },
+    {
+      "n_labels": 500,
+      "draw": 2,
+      "macro_f1": 0.39893492962462956,
+      "accuracy": 0.514983164983165,
+      "macro_f1_llm_subsample": 0.39646417090965824,
+      "accuracy_llm_subsample": 0.522
+    },
+    {
+      "n_labels": 1500,
+      "draw": 0,
+      "macro_f1": 0.47482806628839497,
+      "accuracy": 0.5507407407407408,
+      "macro_f1_llm_subsample": 0.45971634545713275,
+      "accuracy_llm_subsample": 0.566
+    },
+    {
+      "n_labels": 1500,
+      "draw": 1,
+      "macro_f1": 0.4612770196402876,
+      "accuracy": 0.550976430976431,
+      "macro_f1_llm_subsample": 0.45856174061891175,
+      "accuracy_llm_subsample": 0.552
+    },
+    {
+      "n_labels": 1500,
+      "draw": 2,
+      "macro_f1": 0.46604578692937904,
+      "accuracy": 0.555993265993266,
+      "macro_f1_llm_subsample": 0.4579301359233588,
+      "accuracy_llm_subsample": 0.564
+    },
+    {
+      "n_labels": 5000,
+      "draw": 0,
+      "macro_f1": 0.5210290973228068,
+      "accuracy": 0.5811111111111111,
+      "macro_f1_llm_subsample": 0.5023293170981623,
+      "accuracy_llm_subsample": 0.582
+    },
+    {
+      "n_labels": 5000,
+      "draw": 1,
+      "macro_f1": 0.5156425826671497,
+      "accuracy": 0.5728282828282828,
+      "macro_f1_llm_subsample": 0.5180578610146944,
+      "accuracy_llm_subsample": 0.594
+    },
+    {
+      "n_labels": 5000,
+      "draw": 2,
+      "macro_f1": 0.5174871776328265,
+      "accuracy": 0.5815151515151515,
+      "macro_f1_llm_subsample": 0.5168932182208329,
+      "accuracy_llm_subsample": 0.58
+    },
+    {
+      "n_labels": 20000,
+      "draw": 0,
+      "macro_f1": 0.5520169579982681,
+      "accuracy": 0.6059595959595959,
+      "macro_f1_llm_subsample": 0.5577143388590301,
+      "accuracy_llm_subsample": 0.63
+    },
+    {
+      "n_labels": 20000,
+      "draw": 1,
+      "macro_f1": 0.5494056572663555,
+      "accuracy": 0.6044781144781145,
+      "macro_f1_llm_subsample": 0.5414823575080245,
+      "accuracy_llm_subsample": 0.626
+    },
+    {
+      "n_labels": 20000,
+      "draw": 2,
+      "macro_f1": 0.5530988478144134,
+      "accuracy": 0.6068686868686869,
+      "macro_f1_llm_subsample": 0.569121206035981,
+      "accuracy_llm_subsample": 0.628
+    }
+  ]
+}
