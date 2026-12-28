@@ -1,0 +1,40 @@
+{
+  "validation_runs": [
+    {
+      "model": "qwen2.5-1.5b",
+      "prompt": "names",
+      "macro_f1": 0.15302967563837128,
+      "accuracy": 0.2
+    },
+    {
+      "model": "qwen2.5-1.5b",
+      "prompt": "descriptions",
+      "macro_f1": 0.1421042443507142,
+      "accuracy": 0.24
+    },
+    {
+      "model": "qwen2.5-1.5b",
+      "prompt": "evidence",
+      "macro_f1": 0.08368191721132898,
+      "accuracy": 0.13333333333333333
+    },
+    {
+      "model": "qwen2.5-1.5b",
+      "prompt": "grouped",
+      "macro_f1": 0.16092003044283001,
+      "accuracy": 0.38666666666666666
+    },
+    {
+      "model": "qwen3-4b",
+      "prompt": "grouped",
+      "macro_f1": 0.2409882789142258,
+      "accuracy": 0.38666666666666666
+    }
+  ],
+  "chosen": {
+    "model": "qwen3-4b",
+    "prompt": "grouped",
+    "macro_f1": 0.2409882789142258,
+    "accuracy": 0.38666666666666666
+  }
+}
