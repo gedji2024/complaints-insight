@@ -1,0 +1,501 @@
+complaint_id,model,prompt,label,prediction,seconds
+23892631,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,15.54
+23873862,qwen3-4b,grouped,"Other features, terms, or problems",Problem when making payments,7.06
+21899813,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,7.86
+22605030,qwen3-4b,grouped,Problem with a credit report or credit score,Problem with a purchase shown on your statement,2.61
+21131763,qwen3-4b,grouped,Managing an account,Managing an account,6.57
+20047200,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,6.51
+20386836,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,9.09
+20226337,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,4.2
+22791135,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,10.51
+22520957,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,8.33
+23769573,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,6.31
+24706812,qwen3-4b,grouped,"Other features, terms, or problems",Problem with a purchase shown on your statement,9.62
+23157665,qwen3-4b,grouped,Problem with a credit report or credit score,Problem with a credit report or credit score,5.3
+20066642,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,9.65
+22078934,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,10.5
+22115392,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,4.9
+23655174,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,7.4
+20570144,qwen3-4b,grouped,Managing an account,Managing an account,4.96
+21715971,qwen3-4b,grouped,Getting a credit card,Problem with a lender or other company charging your account,5.25
+20191624,qwen3-4b,grouped,Closing an account,Problem with a lender or other company charging your account,11.65
+22600686,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,10.9
+23482721,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,10.15
+21857312,qwen3-4b,grouped,Trouble using your card,Problem when making payments,8.37
+20386378,qwen3-4b,grouped,Closing your account,Getting a credit card,5.94
+22350859,qwen3-4b,grouped,Managing an account,Managing an account,4.32
+21494532,qwen3-4b,grouped,Closing an account,Managing an account,3.33
+21201547,qwen3-4b,grouped,Closing your account,Problem with a lender or other company charging your account,5.83
+23128655,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,9.01
+22075125,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,6.46
+22330452,qwen3-4b,grouped,Problem caused by your funds being low,Problem with a lender or other company charging your account,11.61
+22412731,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a lender or other company charging your account,9.38
+20780399,qwen3-4b,grouped,Fees or interest,Closing an account,5.61
+21626287,qwen3-4b,grouped,"Advertising and marketing, including promotional offers",Opening an account,7.09
+21858553,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,6.2
+21152955,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,6.62
+22444609,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a lender or other company charging your account,6.12
+23596094,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,7.49
+23254812,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,8.16
+21759722,qwen3-4b,grouped,Getting a credit card,Problem with a credit report or credit score,8.82
+23119725,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,6.97
+20405738,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,4.01
+20992505,qwen3-4b,grouped,Struggling to pay your bill,Struggling to pay your bill,8.23
+21472310,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,5.81
+22467851,qwen3-4b,grouped,Problem caused by your funds being low,Problem with a lender or other company charging your account,3.23
+21617058,qwen3-4b,grouped,Closing your account,Closing an account,4.74
+24708384,qwen3-4b,grouped,Managing an account,Managing an account,10.91
+20205592,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,5.98
+23990995,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a credit report or credit score,7.37
+21718262,qwen3-4b,grouped,"Advertising and marketing, including promotional offers",Problem with a credit report or credit score,11.21
+21318814,qwen3-4b,grouped,"Other features, terms, or problems",Problem with a purchase shown on your statement,10.23
+21687774,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,5.86
+23130588,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,8.95
+22154966,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a purchase shown on your statement,5.0
+21171323,qwen3-4b,grouped,"Advertising and marketing, including promotional offers",Fees or interest,3.66
+21301876,qwen3-4b,grouped,Managing an account,Managing an account,9.56
+23108455,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,6.88
+21023060,qwen3-4b,grouped,Managing an account,Managing an account,7.78
+20680330,qwen3-4b,grouped,Fees or interest,Problem when making payments,8.69
+20701263,qwen3-4b,grouped,Problem with a credit report or credit score,Problem with a credit report or credit score,6.89
+22116397,qwen3-4b,grouped,"Advertising and marketing, including promotional offers",Struggling to pay your bill,5.16
+23321077,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,8.19
+23571831,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,8.63
+20402525,qwen3-4b,grouped,"Advertising and marketing, including promotional offers",Opening an account,2.7
+22622562,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,6.24
+22710132,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,6.38
+23430246,qwen3-4b,grouped,Closing an account,Problem with a lender or other company charging your account,5.34
+23255156,qwen3-4b,grouped,Problem caused by your funds being low,Problem with a lender or other company charging your account,5.97
+24189762,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,5.73
+23344873,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,12.13
+21317048,qwen3-4b,grouped,"Other features, terms, or problems",Problem with a purchase shown on your statement,6.97
+20207389,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,6.03
+21189572,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,11.44
+21283873,qwen3-4b,grouped,Managing an account,Closing an account,8.23
+21835258,qwen3-4b,grouped,Opening an account,Problem with a credit report or credit score,10.3
+21245517,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,7.36
+21606182,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,5.87
+21759938,qwen3-4b,grouped,Opening an account,Opening an account,7.07
+21423146,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a credit report or credit score,3.14
+21555525,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,9.92
+22075143,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,8.45
+23457862,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,5.21
+21451303,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,4.01
+22153338,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,6.41
+21158794,qwen3-4b,grouped,Closing an account,Problem with a purchase shown on your statement,3.36
+23533605,qwen3-4b,grouped,Problem caused by your funds being low,Problem with a lender or other company charging your account,8.71
+19930461,qwen3-4b,grouped,Problem when making payments,Problem with a credit report or credit score,9.94
+23673329,qwen3-4b,grouped,Fees or interest,Problem with a lender or other company charging your account,3.35
+20297397,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,5.23
+20817985,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,6.65
+23668186,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,5.28
+22428182,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a lender or other company charging your account,5.65
+22215957,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,6.76
+22523153,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,3.53
+22360516,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,6.88
+22914030,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,7.03
+22592539,qwen3-4b,grouped,"Advertising and marketing, including promotional offers",Problem with a credit report or credit score,7.19
+20071862,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,9.09
+22376425,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,5.69
+22285500,qwen3-4b,grouped,Trouble using your card,Trouble using your card,9.34
+20379513,qwen3-4b,grouped,Problem caused by your funds being low,Managing an account,9.78
+21648240,qwen3-4b,grouped,Managing an account,Managing an account,4.71
+22443883,qwen3-4b,grouped,"Advertising and marketing, including promotional offers",Problem with a purchase shown on your statement,8.28
+21445375,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a lender or other company charging your account,9.05
+22069624,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,8.91
+22077019,qwen3-4b,grouped,Problem with a credit report or credit score,Problem with a purchase shown on your statement,5.09
+22751350,qwen3-4b,grouped,"Other features, terms, or problems",Problem with a purchase shown on your statement,7.84
+21563823,qwen3-4b,grouped,Fees or interest,Fees or interest,3.3
+22092073,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,9.8
+24229613,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,7.76
+23650682,qwen3-4b,grouped,Managing an account,Managing an account,3.93
+21118779,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,6.72
+22036673,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,8.41
+23819065,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,9.69
+23157017,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a purchase shown on your statement,5.22
+22682094,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,5.97
+24274209,qwen3-4b,grouped,Managing an account,Managing an account,5.7
+22665059,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem when making payments,5.82
+19904397,qwen3-4b,grouped,Managing an account,Managing an account,9.25
+22627402,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,7.95
+22760964,qwen3-4b,grouped,Managing an account,Closing an account,4.78
+19992655,qwen3-4b,grouped,Getting a credit card,Problem with a purchase shown on your statement,10.04
+22065824,qwen3-4b,grouped,Managing an account,Managing an account,3.25
+21524155,qwen3-4b,grouped,Fees or interest,Fees or interest,4.57
+22225396,qwen3-4b,grouped,Problem with a lender or other company charging your account,Managing an account,3.41
+20182934,qwen3-4b,grouped,Closing an account,Managing an account,10.07
+22621786,qwen3-4b,grouped,Closing an account,Closing an account,8.94
+19911041,qwen3-4b,grouped,Problem with a credit report or credit score,Problem with a purchase shown on your statement,9.73
+21910197,qwen3-4b,grouped,Managing an account,Managing an account,4.47
+21066356,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,6.71
+21060940,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,10.24
+21835171,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,10.65
+23048008,qwen3-4b,grouped,Problem caused by your funds being low,Problem with a lender or other company charging your account,7.48
+20386844,qwen3-4b,grouped,Fees or interest,Closing an account,4.46
+20527203,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,7.4
+21056567,qwen3-4b,grouped,Getting a credit card,Problem with a purchase shown on your statement,6.17
+23989784,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,10.53
+21679531,qwen3-4b,grouped,Managing an account,Managing an account,6.36
+22700553,qwen3-4b,grouped,Problem with a credit report or credit score,Problem with a purchase shown on your statement,4.16
+23013167,qwen3-4b,grouped,Opening an account,Closing an account,4.95
+23758613,qwen3-4b,grouped,Closing an account,Problem with a lender or other company charging your account,10.12
+22103132,qwen3-4b,grouped,Closing your account,Problem when making payments,5.1
+24615664,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,4.32
+22290233,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,7.79
+22668299,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a purchase shown on your statement,4.63
+21284387,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,7.24
+22963755,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,5.05
+23226886,qwen3-4b,grouped,Closing your account,Closing your account,7.63
+22965001,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,7.45
+24241685,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,10.49
+21192843,qwen3-4b,grouped,"Other features, terms, or problems",Problem with a purchase shown on your statement,7.77
+22234359,qwen3-4b,grouped,Closing your account,Problem with a lender or other company charging your account,8.65
+22701772,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,5.9
+23142830,qwen3-4b,grouped,"Other features, terms, or problems",Problem with a purchase shown on your statement,3.68
+21022049,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a lender or other company charging your account,5.11
+23472886,qwen3-4b,grouped,Managing an account,Managing an account,7.75
+20012366,qwen3-4b,grouped,Managing an account,Problem with a credit report or credit score,4.59
+23663443,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,8.78
+23269491,qwen3-4b,grouped,Closing your account,Closing your account,9.53
+19948779,qwen3-4b,grouped,Fees or interest,Fees or interest,10.05
+24125400,qwen3-4b,grouped,"Advertising and marketing, including promotional offers",Trouble using your card,8.41
+23903225,qwen3-4b,grouped,Closing an account,Closing an account,5.26
+20852482,qwen3-4b,grouped,Managing an account,Managing an account,3.47
+20004925,qwen3-4b,grouped,Getting a credit card,Problem with a purchase shown on your statement,3.02
+24206305,qwen3-4b,grouped,Problem caused by your funds being low,Problem with a lender or other company charging your account,3.49
+20187407,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,8.05
+21158797,qwen3-4b,grouped,"Advertising and marketing, including promotional offers","Advertising and marketing, including promotional offers",4.14
+21942446,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,10.79
+24462507,qwen3-4b,grouped,Problem caused by your funds being low,Managing an account,9.28
+20019120,qwen3-4b,grouped,"Other features, terms, or problems",Problem with a credit report or credit score,8.5
+20191778,qwen3-4b,grouped,Problem caused by your funds being low,Managing an account,7.63
+24001652,qwen3-4b,grouped,Getting a credit card,Problem with a credit report or credit score,2.52
+23015980,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,7.41
+24156570,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,6.92
+20329035,qwen3-4b,grouped,Opening an account,Opening an account,3.06
+20488749,qwen3-4b,grouped,Closing an account,Managing an account,4.31
+21168515,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,9.25
+23295152,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,3.26
+23819050,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,9.03
+23246638,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a lender or other company charging your account,3.29
+22366045,qwen3-4b,grouped,Getting a credit card,Problem with a purchase shown on your statement,8.13
+22394368,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,7.57
+21202620,qwen3-4b,grouped,Problem with a lender or other company charging your account,Managing an account,7.65
+20823060,qwen3-4b,grouped,Opening an account,Problem with a lender or other company charging your account,8.65
+24268853,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,4.76
+20697481,qwen3-4b,grouped,"Other features, terms, or problems",Problem with a lender or other company charging your account,4.31
+19883687,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,10.4
+22981564,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,220.18
+22566668,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a purchase shown on your statement,281.49
+22171830,qwen3-4b,grouped,"Other features, terms, or problems",Problem with a purchase shown on your statement,10.27
+22706725,qwen3-4b,grouped,Problem caused by your funds being low,Problem with a lender or other company charging your account,3.72
+22622092,qwen3-4b,grouped,"Other features, terms, or problems",Problem with a purchase shown on your statement,4.92
+20692986,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,6.12
+23843006,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,4.82
+23909292,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,10.22
+21743634,qwen3-4b,grouped,Closing an account,Managing an account,5.88
+20683440,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,9.99
+21183850,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,4.99
+23199059,qwen3-4b,grouped,Closing your account,Problem with a lender or other company charging your account,5.94
+21941950,qwen3-4b,grouped,Problem with a credit report or credit score,Closing an account,5.49
+23431716,qwen3-4b,grouped,Managing an account,Managing an account,10.1
+23490902,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a lender or other company charging your account,10.51
+19894781,qwen3-4b,grouped,Problem with a credit report or credit score,Problem with a credit report or credit score,4.99
+20580609,qwen3-4b,grouped,Managing an account,Problem with a credit report or credit score,3.51
+24190135,qwen3-4b,grouped,Closing an account,Managing an account,3.21
+20760194,qwen3-4b,grouped,Problem caused by your funds being low,Problem with a lender or other company charging your account,3.01
+22189440,qwen3-4b,grouped,Closing an account,Problem with a lender or other company charging your account,3.92
+23553876,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,9.05
+20285063,qwen3-4b,grouped,Getting a credit card,Problem with a lender or other company charging your account,3.39
+19962271,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a lender or other company charging your account,4.33
+20379883,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a credit report or credit score,10.92
+21153396,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,9.61
+22229794,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a lender or other company charging your account,10.11
+23050586,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,9.83
+22323801,qwen3-4b,grouped,Getting a credit card,Problem with a purchase shown on your statement,6.46
+20436583,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a lender or other company charging your account,13.05
+23205763,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,11.07
+24233587,qwen3-4b,grouped,Getting a credit card,Problem with a credit report or credit score,4.32
+23764205,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,8.75
+21258139,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a lender or other company charging your account,3.75
+22618748,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,3.54
+21792545,qwen3-4b,grouped,Closing an account,Managing an account,6.87
+20212193,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,4.39
+21663559,qwen3-4b,grouped,Closing an account,Managing an account,9.25
+23761661,qwen3-4b,grouped,Problem with a credit report or credit score,Problem with a purchase shown on your statement,4.95
+22324781,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,10.67
+22679441,qwen3-4b,grouped,Managing an account,Managing an account,3.35
+20519235,qwen3-4b,grouped,"Other features, terms, or problems",Problem with a purchase shown on your statement,6.6
+20333205,qwen3-4b,grouped,Fees or interest,Problem with a credit report or credit score,11.48
+22385956,qwen3-4b,grouped,Getting a credit card,Problem with a purchase shown on your statement,5.73
+23582295,qwen3-4b,grouped,Managing an account,Managing an account,4.97
+20181392,qwen3-4b,grouped,Opening an account,Problem with a credit report or credit score,5.56
+22818854,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,5.74
+23653968,qwen3-4b,grouped,Problem with a credit report or credit score,Problem with a purchase shown on your statement,3.87
+21449535,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,7.05
+23916826,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,8.05
+24129703,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,6.39
+20962811,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,3.77
+23650198,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,10.97
+22217198,qwen3-4b,grouped,Managing an account,Managing an account,6.27
+23652389,qwen3-4b,grouped,Managing an account,Managing an account,10.44
+20112922,qwen3-4b,grouped,Closing an account,Managing an account,4.52
+23322874,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,6.09
+22532085,qwen3-4b,grouped,Problem with a lender or other company charging your account,Managing an account,5.68
+21984249,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,8.37
+21769289,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,5.1
+19897286,qwen3-4b,grouped,Managing an account,Opening an account,6.61
+23815162,qwen3-4b,grouped,Problem caused by your funds being low,Problem with a lender or other company charging your account,10.31
+23785182,qwen3-4b,grouped,Closing an account,Problem with a lender or other company charging your account,6.73
+23250296,qwen3-4b,grouped,Opening an account,Problem with a lender or other company charging your account,4.41
+20069104,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,11.72
+20825464,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,9.37
+23564676,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,4.31
+23486497,qwen3-4b,grouped,Closing an account,Closing an account,5.08
+20147707,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a lender or other company charging your account,8.1
+20995027,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,5.28
+19946153,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,10.25
+23199897,qwen3-4b,grouped,Getting a credit card,Problem with a lender or other company charging your account,9.06
+21471328,qwen3-4b,grouped,Opening an account,Problem with a lender or other company charging your account,7.61
+20689100,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a credit report or credit score,6.64
+21500227,qwen3-4b,grouped,Closing an account,Closing an account,3.56
+23008166,qwen3-4b,grouped,Getting a credit card,Problem with a credit report or credit score,3.02
+24610258,qwen3-4b,grouped,Managing an account,Managing an account,4.74
+23716868,qwen3-4b,grouped,Closing an account,Problem with a lender or other company charging your account,4.81
+20822471,qwen3-4b,grouped,Problem with a credit report or credit score,Problem with a lender or other company charging your account,6.9
+21154560,qwen3-4b,grouped,Managing an account,Problem when making payments,8.33
+20490156,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,9.58
+21419822,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,6.83
+22327092,qwen3-4b,grouped,Getting a credit card,Problem with a credit report or credit score,7.97
+21673450,qwen3-4b,grouped,Closing an account,Closing an account,3.71
+23981297,qwen3-4b,grouped,Managing an account,Problem with a credit report or credit score,7.89
+24124622,qwen3-4b,grouped,Problem when making payments,Problem when making payments,10.74
+24735320,qwen3-4b,grouped,Opening an account,Opening an account,3.78
+22694871,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,9.65
+23989098,qwen3-4b,grouped,Problem with a purchase shown on your statement,Managing an account,7.31
+21072795,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,7.62
+22816809,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,6.16
+20812797,qwen3-4b,grouped,Closing an account,Closing an account,3.62
+22639899,qwen3-4b,grouped,Struggling to pay your bill,Struggling to pay your bill,9.11
+20396037,qwen3-4b,grouped,Managing an account,Managing an account,3.66
+22228916,qwen3-4b,grouped,Managing an account,Managing an account,4.41
+21626073,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,10.57
+22627883,qwen3-4b,grouped,Opening an account,Opening an account,4.19
+21138962,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,8.57
+20358964,qwen3-4b,grouped,Managing an account,Managing an account,5.78
+23326557,qwen3-4b,grouped,Problem caused by your funds being low,Problem with a lender or other company charging your account,11.17
+23308474,qwen3-4b,grouped,Closing your account,Closing your account,3.36
+24628156,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a purchase shown on your statement,10.96
+21764735,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,10.86
+22705815,qwen3-4b,grouped,Fees or interest,Problem with a lender or other company charging your account,7.34
+20167806,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,8.35
+24181219,qwen3-4b,grouped,Managing an account,Problem with a credit report or credit score,3.44
+21194107,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,9.87
+20858623,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,6.02
+21844556,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,7.58
+21766377,qwen3-4b,grouped,Fees or interest,Problem with a lender or other company charging your account,7.42
+22974289,qwen3-4b,grouped,Managing an account,Managing an account,4.48
+24698108,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a lender or other company charging your account,3.88
+23717046,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,6.61
+19899107,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,5.64
+24646043,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,9.67
+21314319,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,10.95
+21413857,qwen3-4b,grouped,Managing an account,Managing an account,3.87
+23992721,qwen3-4b,grouped,Getting a credit card,Getting a credit card,6.8
+23693179,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,6.45
+20027448,qwen3-4b,grouped,"Advertising and marketing, including promotional offers","Advertising and marketing, including promotional offers",9.19
+21149619,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,8.37
+24157601,qwen3-4b,grouped,Problem when making payments,Problem with a purchase shown on your statement,7.66
+21552357,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,7.18
+23924955,qwen3-4b,grouped,Problem caused by your funds being low,Problem with a lender or other company charging your account,9.31
+21886540,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,12.08
+24252450,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,11.29
+21402461,qwen3-4b,grouped,Closing an account,Closing an account,5.96
+20682636,qwen3-4b,grouped,Problem with a credit report or credit score,Problem with a purchase shown on your statement,9.07
+23351420,qwen3-4b,grouped,Problem with a credit report or credit score,Problem with a purchase shown on your statement,6.52
+23906188,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a purchase shown on your statement,5.49
+21033528,qwen3-4b,grouped,Managing an account,Managing an account,3.28
+22507333,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,5.2
+21155698,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,4.45
+24488547,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,9.48
+22962116,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,6.43
+23172329,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,9.78
+23004943,qwen3-4b,grouped,Fees or interest,Fees or interest,11.32
+23817154,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,9.84
+22598983,qwen3-4b,grouped,Problem with a credit report or credit score,Opening an account,6.44
+20359955,qwen3-4b,grouped,Managing an account,Problem with a credit report or credit score,10.46
+23228491,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,11.33
+20540617,qwen3-4b,grouped,Closing an account,Managing an account,3.54
+22983563,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,7.7
+22156005,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,6.28
+24196188,qwen3-4b,grouped,Closing an account,Problem with a purchase shown on your statement,6.81
+23071993,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,8.04
+21636959,qwen3-4b,grouped,Managing an account,Managing an account,3.01
+20861579,qwen3-4b,grouped,Closing your account,Closing your account,4.55
+22630820,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,6.49
+23789794,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,8.55
+22157156,qwen3-4b,grouped,Closing your account,Closing an account,3.35
+22567079,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,5.16
+23750916,qwen3-4b,grouped,"Advertising and marketing, including promotional offers",Problem with a purchase shown on your statement,10.67
+20075881,qwen3-4b,grouped,Closing an account,Problem with a lender or other company charging your account,4.44
+21938830,qwen3-4b,grouped,Problem with a lender or other company charging your account,Managing an account,5.46
+22321592,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,7.66
+21858133,qwen3-4b,grouped,Managing an account,Managing an account,3.32
+23696442,qwen3-4b,grouped,"Other features, terms, or problems",Problem with a lender or other company charging your account,5.84
+22315832,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,8.64
+21461336,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,10.57
+20147287,qwen3-4b,grouped,Problem when making payments,Problem when making payments,8.05
+20554839,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,3.79
+22552193,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,7.11
+21263074,qwen3-4b,grouped,"Advertising and marketing, including promotional offers","Advertising and marketing, including promotional offers",8.91
+24191609,qwen3-4b,grouped,Fees or interest,Problem with a credit report or credit score,7.32
+23097043,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,10.23
+21628568,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,8.22
+23440154,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,9.58
+22892745,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,10.58
+23679236,qwen3-4b,grouped,Closing an account,Closing an account,3.6
+23155605,qwen3-4b,grouped,Managing an account,Problem with a credit report or credit score,11.03
+21164587,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a lender or other company charging your account,3.61
+19957788,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a lender or other company charging your account,5.41
+23952284,qwen3-4b,grouped,Managing an account,Trouble using your card,9.69
+22747520,qwen3-4b,grouped,"Other features, terms, or problems",Problem with a credit report or credit score,6.45
+23227395,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,7.56
+22612900,qwen3-4b,grouped,Closing an account,Problem with a lender or other company charging your account,9.71
+22777202,qwen3-4b,grouped,Struggling to pay your bill,Problem when making payments,6.23
+21878144,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,10.63
+21018473,qwen3-4b,grouped,"Other features, terms, or problems",Problem with a purchase shown on your statement,5.69
+23911361,qwen3-4b,grouped,Problem caused by your funds being low,Managing an account,8.56
+22368839,qwen3-4b,grouped,Problem when making payments,Problem with a lender or other company charging your account,5.35
+23426541,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,10.51
+21432968,qwen3-4b,grouped,Problem with a credit report or credit score,Problem with a credit report or credit score,5.69
+24253229,qwen3-4b,grouped,Closing your account,Closing your account,7.79
+21018973,qwen3-4b,grouped,"Advertising and marketing, including promotional offers",Problem with a purchase shown on your statement,6.03
+20206618,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,10.34
+24121902,qwen3-4b,grouped,Problem with a lender or other company charging your account,Managing an account,2.72
+20999534,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,3.54
+23243487,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a lender or other company charging your account,6.94
+20526998,qwen3-4b,grouped,Closing an account,Problem with a credit report or credit score,7.71
+21191767,qwen3-4b,grouped,Managing an account,Problem with a credit report or credit score,5.19
+21387846,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a lender or other company charging your account,9.28
+21757019,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,11.33
+23670198,qwen3-4b,grouped,"Advertising and marketing, including promotional offers",Problem with a purchase shown on your statement,6.71
+24145786,qwen3-4b,grouped,Closing an account,Closing an account,3.01
+21529716,qwen3-4b,grouped,"Other features, terms, or problems",Problem with a purchase shown on your statement,10.01
+23928097,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,9.55
+20821469,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a lender or other company charging your account,5.94
+22589425,qwen3-4b,grouped,Problem with a credit report or credit score,Problem with a credit report or credit score,7.33
+21737794,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,6.95
+22704363,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,5.31
+22290029,qwen3-4b,grouped,Managing an account,Opening an account,4.81
+21222079,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a lender or other company charging your account,5.01
+20276640,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,6.97
+21746901,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,11.15
+21908497,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,9.23
+23546846,qwen3-4b,grouped,Managing an account,Managing an account,10.5
+20378399,qwen3-4b,grouped,Problem caused by your funds being low,Problem with a lender or other company charging your account,6.95
+21160393,qwen3-4b,grouped,Managing an account,Managing an account,8.06
+19940563,qwen3-4b,grouped,Problem with a lender or other company charging your account,Managing an account,5.54
+20371356,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,6.86
+21510212,qwen3-4b,grouped,Managing an account,Problem with a credit report or credit score,5.64
+20032924,qwen3-4b,grouped,Closing an account,Closing an account,3.63
+21196666,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,5.31
+22184695,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,9.52
+23981288,qwen3-4b,grouped,Managing an account,Managing an account,4.15
+21507740,qwen3-4b,grouped,Managing an account,Managing an account,3.94
+21313449,qwen3-4b,grouped,Opening an account,Problem with a credit report or credit score,7.54
+20236628,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a lender or other company charging your account,6.52
+23300513,qwen3-4b,grouped,Closing an account,Closing an account,7.83
+24196950,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,4.17
+21637109,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,8.97
+21096420,qwen3-4b,grouped,"Other features, terms, or problems",Problem with a lender or other company charging your account,8.1
+23044713,qwen3-4b,grouped,Problem with a credit report or credit score,Problem with a purchase shown on your statement,7.27
+22620174,qwen3-4b,grouped,Fees or interest,Fees or interest,10.86
+21937530,qwen3-4b,grouped,"Other features, terms, or problems",Problem with a credit report or credit score,10.08
+21102500,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a lender or other company charging your account,7.58
+20833444,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,6.26
+23804422,qwen3-4b,grouped,Problem with a lender or other company charging your account,Managing an account,12.42
+20487808,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,7.01
+21745711,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a purchase shown on your statement,11.1
+20147301,qwen3-4b,grouped,Closing your account,Closing your account,9.2
+21635673,qwen3-4b,grouped,Trouble using your card,Trouble using your card,8.73
+22467942,qwen3-4b,grouped,Problem with a lender or other company charging your account,Managing an account,10.01
+20184959,qwen3-4b,grouped,Opening an account,Opening an account,6.02
+22965097,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a purchase shown on your statement,12.35
+23967428,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,11.63
+20100037,qwen3-4b,grouped,Closing an account,Problem with a lender or other company charging your account,8.8
+21092917,qwen3-4b,grouped,Managing an account,Closing an account,3.05
+21242486,qwen3-4b,grouped,Problem with a purchase shown on your statement,Managing an account,3.08
+23922806,qwen3-4b,grouped,Managing an account,Managing an account,4.06
+23168995,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,11.49
+23529103,qwen3-4b,grouped,"Other features, terms, or problems",Problem with a purchase shown on your statement,9.72
+22794164,qwen3-4b,grouped,Problem with a credit report or credit score,Problem with a credit report or credit score,4.86
+20591516,qwen3-4b,grouped,Closing your account,Problem with a credit report or credit score,4.7
+23120319,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,5.99
+22597482,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,11.31
+21556762,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,6.18
+23665020,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,9.06
+21212563,qwen3-4b,grouped,Fees or interest,Problem with a purchase shown on your statement,8.29
+21694947,qwen3-4b,grouped,Managing an account,Managing an account,8.21
+23463070,qwen3-4b,grouped,Getting a credit card,Problem with a credit report or credit score,2.81
+23575945,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,8.79
+23875248,qwen3-4b,grouped,Closing an account,Managing an account,7.14
+22200794,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,9.55
+23648331,qwen3-4b,grouped,Closing an account,Managing an account,2.99
+21831576,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,10.42
+21465329,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a lender or other company charging your account,7.46
+23566457,qwen3-4b,grouped,Trouble using your card,Trouble using your card,7.2
+20618058,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,10.78
+22684648,qwen3-4b,grouped,Closing your account,Problem with a purchase shown on your statement,5.53
+22844893,qwen3-4b,grouped,Closing an account,Problem with a lender or other company charging your account,8.59
+21520463,qwen3-4b,grouped,"Other features, terms, or problems",Problem with a credit report or credit score,3.96
+23448996,qwen3-4b,grouped,Managing an account,Managing an account,5.87
+23223226,qwen3-4b,grouped,"Other features, terms, or problems",Getting a credit card,7.74
+22818381,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,7.61
+23899067,qwen3-4b,grouped,Getting a credit card,Problem with a purchase shown on your statement,3.77
+21210999,qwen3-4b,grouped,Problem caused by your funds being low,Problem with a lender or other company charging your account,10.99
+22766241,qwen3-4b,grouped,Closing an account,Managing an account,6.95
+21251517,qwen3-4b,grouped,Closing an account,Closing an account,4.3
+20843986,qwen3-4b,grouped,Managing an account,Closing an account,4.98
+20779579,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,8.43
+20018194,qwen3-4b,grouped,Closing your account,Problem with a credit report or credit score,6.55
+21128744,qwen3-4b,grouped,Closing your account,Closing an account,3.31
+20145120,qwen3-4b,grouped,"Other features, terms, or problems",Problem with a purchase shown on your statement,6.77
+19970629,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,6.64
+19952027,qwen3-4b,grouped,Getting a credit card,Problem with a credit report or credit score,3.94
+21607775,qwen3-4b,grouped,Closing your account,Problem with a credit report or credit score,6.49
+22281860,qwen3-4b,grouped,Closing your account,Problem with a purchase shown on your statement,4.74
+21905978,qwen3-4b,grouped,Managing an account,Problem with a purchase shown on your statement,7.96
+20121664,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,6.46
+21219953,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,6.17
+21768382,qwen3-4b,grouped,Problem with a credit report or credit score,Problem with a purchase shown on your statement,6.26
+23115887,qwen3-4b,grouped,"Advertising and marketing, including promotional offers","Advertising and marketing, including promotional offers",9.13
+22975967,qwen3-4b,grouped,Problem with a purchase shown on your statement,Managing an account,10.47
+23912164,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,5.5
+19951708,qwen3-4b,grouped,Problem with a credit report or credit score,Problem with a lender or other company charging your account,4.81
+20489779,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a lender or other company charging your account,8.27
+24020517,qwen3-4b,grouped,Closing an account,Closing an account,9.67
+22623537,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a credit report or credit score,5.56
+23524243,qwen3-4b,grouped,Trouble using your card,Trouble using your card,10.71
+21540913,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,6.28
+23264246,qwen3-4b,grouped,Managing an account,Managing an account,9.52
+20353913,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,10.47
+21902028,qwen3-4b,grouped,Managing an account,Managing an account,7.17
+20832638,qwen3-4b,grouped,Problem with a lender or other company charging your account,Managing an account,8.5
+22616930,qwen3-4b,grouped,Opening an account,Problem with a credit report or credit score,10.9
+20954820,qwen3-4b,grouped,"Other features, terms, or problems",Problem with a lender or other company charging your account,6.09
+21481542,qwen3-4b,grouped,Getting a credit card,Problem with a credit report or credit score,3.18
+20566216,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a lender or other company charging your account,10.28
+20500651,qwen3-4b,grouped,Problem with a credit report or credit score,Problem with a lender or other company charging your account,7.9
+23485189,qwen3-4b,grouped,Managing an account,Managing an account,6.26
+20325287,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,7.95
+19968855,qwen3-4b,grouped,"Advertising and marketing, including promotional offers",Problem with a purchase shown on your statement,9.56
+23196495,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,11.39
+22967073,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,7.24
+23778151,qwen3-4b,grouped,Closing your account,Getting a credit card,3.79
+22804448,qwen3-4b,grouped,Problem with a lender or other company charging your account,Managing an account,6.64
+24031851,qwen3-4b,grouped,Struggling to pay your bill,Problem with a purchase shown on your statement,5.61
+24013103,qwen3-4b,grouped,Problem with a purchase shown on your statement,Problem with a purchase shown on your statement,10.72
+23801343,qwen3-4b,grouped,Fees or interest,Fees or interest,8.23
+21410531,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,5.56
+23263191,qwen3-4b,grouped,Managing an account,Problem with a lender or other company charging your account,3.62
+21645078,qwen3-4b,grouped,Problem with a lender or other company charging your account,Problem with a lender or other company charging your account,7.37
