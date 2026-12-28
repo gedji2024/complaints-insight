@@ -96,7 +96,8 @@ def issue_schema(variant: str, labels: list[str]) -> dict:
 
 @contextmanager
 def server(model: str) -> Iterator[None]:
-    cmd = [SERVER, "-m", GGUF[model], "--port", PORT, "-c", 4096, "-np", 1, "-t", 4, "--no-webui"]
+    cmd = [SERVER, "-m", GGUF[model], "--port", PORT, "-c", 4096, "-np", 1, "-t", 4, "--no-webui",
+           "--cache-ram", 0]  # without this, saved prompts fill the memory
     proc = subprocess.Popen([str(c) for c in cmd], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     try:
         for _ in range(120):
